@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa da Clínica Aurora</title>
+  <style>
+    :root { color-scheme: light dark; --paper: #eef3f0; --ink: #142723; --accent: #0c6655; --street: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #1a2925; --ink: #e9f1ed; --accent: #8fdfc2; --street: #263a34; }
+    }
+    html, body { margin: 0; block-size: 100%; font-family: system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+    svg { inline-size: 100%; block-size: 100%; display: block; }
+    .street { stroke: var(--street); stroke-width: 18; fill: none; }
+    .pin { fill: var(--accent); }
+    .label { fill: var(--ink); font-size: 15px; font-weight: 650; }
+    .small { fill: var(--ink); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <svg viewBox="0 0 600 450" role="img" aria-labelledby="titulo descricao">
+    <title id="titulo">Mapa esquemático da Clínica Aurora</title>
+    <desc id="descricao">A clínica fica na Rua dos Aimorés, 1045, no bairro Lourdes, em Belo Horizonte, entre a Avenida do Contorno e a Praça da Liberdade.</desc>
+    <rect width="600" height="450" fill="var(--paper)"/>
+    <path class="street" d="M0 120 H600 M0 300 H600 M140 0 V450 M420 0 V450"/>
+    <path class="street" d="M0 450 L600 0" stroke-width="12"/>
+    <text class="label" x="16" y="106">Av. do Contorno</text>
+    <text class="label" x="16" y="286">Rua dos Aimorés</text>
+    <text class="small" x="150" y="40">Rua Pernambuco</text>
+    <text class="small" x="430" y="40">Praça da Liberdade</text>
+    <path class="pin" d="M280 300 a20 20 0 1 1 40 0 q0 28 -20 46 q-20 -18 -20 -46 z"/>
+    <circle cx="300" cy="300" r="7" fill="var(--paper)"/>
+    <text class="label" x="330" y="290">Clínica Aurora</text>
+    <text class="small" x="330" y="310">Rua dos Aimorés, 1045 — 3º andar</text>
+  </svg>
+</body>
+</html>

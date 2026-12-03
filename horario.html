@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Horários de atendimento e valores das consultas da Clínica Aurora: clínica geral, psicologia, pediatria e oftalmologia.">
+  <title>Horário de Atendimento | Clínica Aurora</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Clínica Aurora</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Página Principal</a></li>
+          <li><a href="sobre.html">Sobre a clínica</a></li>
+          <li><a href="horario.html" aria-current="page">Horário de Atendimento</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap">
+    <section class="hero" aria-labelledby="titulo-horarios">
+      <img src="imagens/horarios.webp" alt="Ilustração de uma agenda com horários e linhas em azul, representando o calendário da clínica" width="1200" height="600">
+      <div class="hero-text">
+        <h1 id="titulo-horarios" tabindex="-1">Horários e serviços</h1>
+        <p>Planeje sua visita com antecedência.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="servicos-texto">
+      <h2 id="servicos-texto">Como funciona</h2>
+      <p>Atendemos de segunda a sexta das <strong>8h às 19h</strong>, com agenda reduzida aos sábados. A tabela abaixo mostra o horário de cada especialidade e o valor da consulta. Em feriados, apenas clínica geral e psicologia funcionam, das 8h às 14h.</p>
+      <p>Os horários são distribuídos em intervalos de 30 minutos. <abbr title="A cada 30 minutos">A cada 30 min</abbr>, uma nova pessoa é atendida — exceto em sessões de psicologia, que duram 50 minutos.</p>
+    </section>
+
+    <section aria-labelledby="tabela-titulo">
+      <h2 id="tabela-titulo">Tabela de horários e preços</h2>
+      <div class="table-wrapper" role="region" aria-labelledby="tabela-legenda" tabindex="0">
+        <table>
+          <caption id="tabela-legenda">Horários e valores por especialidade — valores em reais (R$), em 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Serviço</th>
+              <th scope="col">Segunda a Sexta</th>
+              <th scope="col">Sábados</th>
+              <th scope="col">Feriados</th>
+              <th scope="col">Valor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Clínica geral</th>
+              <td data-label="Segunda a Sexta">08h – 19h</td>
+              <td data-label="Sábados">08h – 14h</td>
+              <td data-label="Feriados">08h – 14h</td>
+              <td data-label="Valor">R$ 180</td>
+            </tr>
+            <tr>
+              <th scope="row">Psicologia</th>
+              <td data-label="Segunda a Sexta">08h – 19h</td>
+              <td data-label="Sábados">08h – 14h</td>
+              <td data-label="Feriados">08h – 14h</td>
+              <td data-label="Valor">R$ 220</td>
+            </tr>
+            <tr>
+              <th scope="row">Pediatria</th>
+              <td data-label="Segunda a Sexta">08h – 19h</td>
+              <td data-label="Sábados">08h – 18h</td>
+              <td data-label="Feriados">—</td>
+              <td data-label="Valor">R$ 200</td>
+            </tr>
+            <tr>
+              <th scope="row">Oftalmologia</th>
+              <td data-label="Segunda a Sexta">08h – 19h</td>
+              <td data-label="Sábados">08h – 18h</td>
+              <td data-label="Feriados">—</td>
+              <td data-label="Valor">R$ 240</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><small>Valores sujeitos a reajuste anual. Planos de saúde conveniados podem ter tabelas próprias; confirme na ligação.</small></p>
+    </section>
+
+    <section aria-labelledby="agendar">
+      <h2 id="agendar">Agendamento</h2>
+      <p>Escolha o serviço, informe sua disponibilidade e entraremos em contato para confirmar. Solicitações recebidas após as 17h de sexta são respondidas na segunda-feira seguinte.</p>
+      <p><a href="contato.html">Ir ao formulário de contato →</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Clínica Aurora</strong> — Rua dos Aimorés, 1045, 3º andar, Lourdes, Belo Horizonte/MG.</p>
+      <ul>
+        <li><a href="tel:+553132201440">(31) 3220-1440</a></li>
+        <li><a href="https://wa.me/553199881440" target="_blank" rel="noopener noreferrer">WhatsApp (31) 99881-1440<span class="sr-only"> (abre em nova aba)</span></a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+      </ul>
+      <p>Atendimento de segunda a sexta, das 8h às 19h. Sábados até 14h.</p>
+    </div>
+  </footer>
+</body>
+</html>

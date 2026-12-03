@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Fale com a Clínica Aurora: telefone, WhatsApp, endereço, mapa e formulário de contato em Belo Horizonte.">
+  <title>Contato | Clínica Aurora</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Clínica Aurora</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Página Principal</a></li>
+          <li><a href="sobre.html">Sobre a clínica</a></li>
+          <li><a href="horario.html">Horário de Atendimento</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap">
+    <section class="hero" aria-labelledby="titulo-contato">
+      <img src="imagens/contato.webp" alt="Ilustração de um envelope, telefone e pin de mapa em tons quentes, representando os canais de contato" width="1200" height="600">
+      <div class="hero-text">
+        <h1 id="titulo-contato" tabindex="-1">Vamos conversar</h1>
+        <p>Escolha o canal mais confortável para você.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="canais">
+      <h2 id="canais">Canais de contato</h2>
+      <div class="contact-grid">
+        <div>
+          <h3>Fale com a recepção</h3>
+          <ul class="contact-list">
+            <li>Telefone: <a href="tel:+553132201440">(31) 3220-1440</a></li>
+            <li>Celular: <a href="tel:+553199881440">(31) 99881-1440</a></li>
+            <li>WhatsApp: <a href="https://wa.me/553199881440" target="_blank" rel="noopener noreferrer">(31) 99881-1440<span class="sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+          <h3>Endereço</h3>
+          <address>
+            Rua dos Aimorés, 1045 — 3º andar<br>
+            Bairro Lourdes<br>
+            Belo Horizonte/MG — CEP 30140-071
+          </address>
+          <p><small>Estacionamento conveniado no mesmo quarteirão. Prédio com acessibilidade e elevador.</small></p>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            src="mapa.html"
+            title="Mapa esquemático da Clínica Aurora na Rua dos Aimorés, 1045, Lourdes, Belo Horizonte"
+            width="600" height="450" loading="lazy"></iframe>
+          <p><small>Mapa esquemático e acessível. Para navegação completa, <a href="https://www.google.com/maps/search/?api=1&query=Rua+dos+Aimor%C3%A9s+1045+Lourdes+Belo+Horizonte+MG" target="_blank" rel="noopener noreferrer">abrir endereço no Google Maps<span class="sr-only"> (abre em nova aba)</span></a>.</small></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="formulario-titulo">
+      <h2 id="formulario-titulo">Formulário de contato</h2>
+      <p>Preencha os campos abaixo. Usaremos seus dados apenas para responder à sua mensagem.</p>
+      <!-- Formulário estático: action local de demonstração. Em produção, aponte para um endpoint HTTPS com validação no servidor. -->
+      <form action="contato.html" method="post" aria-labelledby="formulario-titulo">
+        <p class="hint">Campos marcados com <span aria-hidden="true">*</span> são obrigatórios.</p>
+        <div class="field">
+          <label for="nome">Nome <span aria-hidden="true">*</span></label>
+          <input type="text" id="nome" name="nome" autocomplete="name" required minlength="2" maxlength="100" enterkeyhint="next">
+        </div>
+        <div class="field">
+          <label for="email">E-mail <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" autocapitalize="none" spellcheck="false" required maxlength="254" enterkeyhint="next">
+          <span class="hint" id="email-dica">Usaremos este endereço apenas para responder.</span>
+        </div>
+        <div class="field">
+          <label for="assunto">Assunto <span aria-hidden="true">*</span></label>
+          <input type="text" id="assunto" name="assunto" required minlength="3" maxlength="120" enterkeyhint="next">
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem <span aria-hidden="true">*</span></label>
+          <textarea id="mensagem" name="mensagem" rows="6" required minlength="10" maxlength="2000" aria-describedby="mensagem-dica"></textarea>
+          <span class="hint" id="mensagem-dica">Conte como podemos ajudar e, se quiser, uma horário preferido.</span>
+        </div>
+        <div class="actions">
+          <button type="submit">Enviar mensagem</button>
+          <button type="reset">Limpar formulário</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Clínica Aurora</strong> — Rua dos Aimorés, 1045, 3º andar, Lourdes, Belo Horizonte/MG.</p>
+      <ul>
+        <li><a href="tel:+553132201440">(31) 3220-1440</a></li>
+        <li><a href="https://wa.me/553199881440" target="_blank" rel="noopener noreferrer">WhatsApp (31) 99881-1440<span class="sr-only"> (abre em nova aba)</span></a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+      </ul>
+      <p>Atendimento de segunda a sexta, das 8h às 19h. Sábados até 14h.</p>
+    </div>
+  </footer>
+</body>
+</html>
